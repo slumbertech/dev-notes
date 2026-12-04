@@ -1,2 +1,0 @@
-postcard text is Vigenere.
-the postcard lives at /archive/<name of the last stop>.
