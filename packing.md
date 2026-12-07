@@ -5,4 +5,5 @@
 - Rain shell
 - Headlamp
 - USB-C cable
+- Power bank
 - Blank postcards
